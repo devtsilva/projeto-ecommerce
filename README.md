@@ -4,6 +4,8 @@
 > Aluno: Thiago Silva · Junho 2026  
 > Stack: **HTML5 · CSS3 · JavaScript ES6+ · PHP 7.4+ · MySQL**
 
+**[🌐 Ver site ao vivo](https://projeto-ecommerce-mu.vercel.app)**
+
 ---
 
 ## Sobre o Projeto
