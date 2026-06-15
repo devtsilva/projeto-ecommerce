@@ -1,0 +1,23 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.suo
+*.swp
+*.swo
+
+# PHP
+vendor/
+composer.lock
+
+# Variáveis de ambiente (nunca commitar credenciais reais)
+.env
+.env.local
+
+# Logs
+*.log
+error_log

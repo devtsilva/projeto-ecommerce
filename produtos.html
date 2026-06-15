@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catálogo completo de produtos AlphaDrop – eletrônicos e acessórios tech." />
+  <title>Produtos — AlphaDrop</title>
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Produtos — AlphaDrop" />
+  <meta property="og:description" content="Catálogo completo de eletrônicos, periféricos e acessórios tech com os melhores preços." />
+  <meta property="og:site_name"   content="AlphaDrop" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#07070f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f4f8" media="(prefers-color-scheme: light)" />
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="header" id="header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="AlphaDrop — Página inicial">
+        <div class="logo-mark" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        Alpha<span>Drop</span>
+      </a>
+
+      <div class="header-search" role="search">
+        <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos" id="input-busca" />
+      </div>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="produtos.html" class="nav-link ativo">Produtos</a>
+        <a href="sobre.html" class="nav-link">Sobre</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-acoes">
+        <button class="btn-tema" id="btn-tema" aria-label="Alternar tema" title="Alternar tema">
+          <svg id="icon-lua" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="icon-sol" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <a href="favoritos.html" class="btn-favoritos" aria-label="Meus favoritos" title="Favoritos">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-favoritos" id="badge-favoritos" aria-live="polite"></span>
+        </a>
+        <a href="carrinho.html" class="btn-carrinho" aria-label="Carrinho de compras">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="carrinho-texto">Carrinho</span>
+          <span class="badge-carrinho" id="badge-carrinho" aria-live="polite"></span>
+        </a>
+        <button class="btn-menu" id="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+          <svg id="icon-menu" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="icon-fechar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav-principal" aria-label="Menu mobile">
+      <ul class="nav-lista" role="list">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html" class="ativo">Produtos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="carrinho.html">Carrinho</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <div class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="index.html">Início</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <span aria-current="page">Produtos</span>
+        </nav>
+        <h1>Todos os Produtos</h1>
+        <p>Explore o catálogo completo de eletrônicos e acessórios tech.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="produtos-layout">
+
+        <!-- Sidebar filtros -->
+        <aside class="filtros-sidebar" aria-label="Filtros de produtos">
+
+          <button class="filtros-toggle" id="filtros-toggle" aria-expanded="false" aria-controls="filtros-corpo">
+            <span>Filtros</span>
+            <span class="filtros-badge" id="filtros-badge" style="display:none">0</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="filtros-corpo" id="filtros-corpo">
+            <h2>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filtros
+            </h2>
+
+            <div class="filtro-grupo" role="group" aria-labelledby="label-categoria">
+              <h3 id="label-categoria">Categoria</h3>
+              <ul role="list">
+                <li><label><input type="checkbox" name="categoria" value="Audio" />Áudio</label></li>
+                <li><label><input type="checkbox" name="categoria" value="Periféricos" />Periféricos</label></li>
+                <li><label><input type="checkbox" name="categoria" value="Armazenamento" />Armazenamento</label></li>
+                <li><label><input type="checkbox" name="categoria" value="Acessórios" />Acessórios</label></li>
+                <li><label><input type="checkbox" name="categoria" value="Monitores" />Monitores</label></li>
+              </ul>
+            </div>
+
+            <div class="filtro-grupo" role="group" aria-labelledby="label-preco">
+              <h3 id="label-preco">Preço máximo</h3>
+              <input type="range" id="filtro-preco" min="0" max="1500" step="50" value="1500" aria-label="Filtrar por preço máximo" />
+              <span id="preco-valor">R$ 1.500</span>
+            </div>
+
+            <div class="filtro-grupo" role="group" aria-labelledby="label-avaliacao">
+              <h3 id="label-avaliacao">Avaliação mínima</h3>
+              <ul role="list">
+                <li><label><input type="radio" name="avaliacao" value="0" checked />Todas</label></li>
+                <li><label><input type="radio" name="avaliacao" value="4" />4 estrelas ou mais</label></li>
+                <li><label><input type="radio" name="avaliacao" value="4.5" />4.5 estrelas ou mais</label></li>
+              </ul>
+            </div>
+
+            <div class="filtro-grupo">
+              <label style="font-weight:600;"><input type="checkbox" id="filtro-novo" />Somente novidades</label>
+            </div>
+
+            <button class="btn btn-outline" id="btn-limpar" style="width:100%;margin-top:0.5rem;">Limpar Filtros</button>
+          </div>
+        </aside>
+
+        <!-- Grid produtos -->
+        <section aria-label="Lista de produtos">
+          <div class="produtos-toolbar">
+            <p id="produtos-contagem" aria-live="polite">Carregando...</p>
+            <label for="ordenar" class="sr-only">Ordenar por</label>
+            <select id="ordenar" aria-label="Ordenar produtos">
+              <option value="padrao">Padrão</option>
+              <option value="preco-asc">Menor preço</option>
+              <option value="preco-desc">Maior preço</option>
+              <option value="avaliacao">Melhor avaliação</option>
+              <option value="nome">Nome (A–Z)</option>
+            </select>
+          </div>
+
+          <div class="produtos-grid" id="grid-produtos" role="list" aria-label="Produtos">
+            <p class="loading" aria-live="polite">
+              <span class="spinner" aria-hidden="true"></span>
+              Carregando produtos...
+            </p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="footer-logo" aria-label="AlphaDrop — Página inicial">
+            <div class="footer-logo-icon" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <span>Alpha<span>Drop</span></span>
+          </a>
+          <p class="footer-desc">Sua loja de eletrônicos e acessórios tech. Qualidade, preço justo e entrega garantida em todo o Brasil.</p>
+          <div class="footer-social" aria-label="Redes sociais">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" class="footer-social-link" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Loja</h4>
+          <ul class="footer-lista" role="list">
+            <li><a href="produtos.html">Todos os Produtos</a></li>
+            <li><a href="produtos.html?categoria=Audio">Áudio</a></li>
+            <li><a href="produtos.html?categoria=Periféricos">Periféricos</a></li>
+            <li><a href="produtos.html?categoria=Armazenamento">Armazenamento</a></li>
+            <li><a href="produtos.html?categoria=Acessórios">Acessórios</a></li>
+            <li><a href="produtos.html?categoria=Monitores">Monitores</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Institucional</h4>
+          <ul class="footer-lista" role="list">
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Trocas e Devoluções</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Fale Conosco</h4>
+          <ul class="footer-lista footer-lista-contato" role="list">
+            <li><a href="mailto:contato@alphadrop.com.br" class="footer-contato-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>contato@alphadrop.com.br</a></li>
+            <li><a href="tel:+558530000000" class="footer-contato-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16h1.92z"/></svg>(85) 3000-0000</a></li>
+            <li><span class="footer-contato-link footer-contato-texto"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Fortaleza, CE</span></li>
+            <li><span class="footer-contato-link footer-contato-texto"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Seg–Sex: 9h–18h · Sáb: 9h–13h</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom-wrapper">
+      <div class="container">
+        <div class="footer-bottom">
+          <span class="footer-copy">© 2026 <strong>AlphaDrop</strong>. Todos os direitos reservados.</span>
+          <div class="footer-selos" aria-label="Selos de confiança">
+            <span class="footer-selo"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Compra Segura</span>
+            <span class="footer-selo"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Garantia 30 dias</span>
+            <span class="footer-selo"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Frete Rápido</span>
+          </div>
+          <span class="footer-admin"><a href="admin/index.php">Área Admin</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="btn-scroll-top" id="btn-scroll-top" aria-label="Voltar ao topo">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <script src="js/app.js"></script>
+</body>
+</html>

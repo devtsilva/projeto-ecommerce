@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AlphaDrop — Eletrônicos e acessórios tech premium. Os melhores produtos, os melhores preços." />
+  <title>AlphaDrop — Tech Store</title>
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="AlphaDrop — Tech Store" />
+  <meta property="og:description" content="Eletrônicos e acessórios tech premium. Os melhores produtos, os melhores preços." />
+  <meta property="og:site_name"   content="AlphaDrop" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#07070f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f4f8" media="(prefers-color-scheme: light)" />
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- Noise overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header" role="banner">
+    <div class="header-inner">
+
+      <a href="index.html" class="logo" aria-label="AlphaDrop — Página inicial">
+        <div class="logo-mark" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        Alpha<span>Drop</span>
+      </a>
+
+      <div class="header-search" role="search">
+        <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos" id="input-busca" />
+      </div>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="index.html" class="nav-link ativo">Início</a>
+        <a href="produtos.html" class="nav-link">Produtos</a>
+        <a href="sobre.html" class="nav-link">Sobre</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-acoes">
+        <button class="btn-tema" id="btn-tema" aria-label="Alternar tema" title="Alternar tema">
+          <svg id="icon-lua" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="icon-sol" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+
+        <a href="favoritos.html" class="btn-favoritos" aria-label="Meus favoritos" title="Favoritos">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-favoritos" id="badge-favoritos" aria-live="polite"></span>
+        </a>
+        <a href="carrinho.html" class="btn-carrinho" aria-label="Carrinho de compras">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="carrinho-texto">Carrinho</span>
+          <span class="badge-carrinho" id="badge-carrinho" aria-live="polite"></span>
+        </a>
+
+        <button class="btn-menu" id="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+          <svg id="icon-menu" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg id="icon-fechar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav-principal" aria-label="Menu mobile">
+      <ul class="nav-lista" role="list">
+        <li><a href="index.html" class="ativo">Início</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="carrinho.html">Carrinho</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-aurora" aria-hidden="true">
+        <div class="aurora-orb aurora-1"></div>
+        <div class="aurora-orb aurora-2"></div>
+        <div class="aurora-orb aurora-3"></div>
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <canvas class="hero-fx hero-fx-stars" aria-hidden="true"></canvas>
+      <canvas class="hero-fx hero-fx-net" aria-hidden="true"></canvas>
+
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="dot-pulse"></span>
+            Tech Store Premium
+          </div>
+
+          <h1 class="hero-title">
+            O futuro da<br>
+            <span class="gradient-text">tecnologia</span><br>
+            está aqui.
+          </h1>
+
+          <p class="hero-desc">
+            Eletrônicos premium, periféricos gamer e acessórios tech selecionados para quem exige o melhor. Entrega rápida em todo o Brasil.
+          </p>
+
+          <div class="hero-cta">
+            <a href="produtos.html" class="btn-primary">
+              Explorar produtos
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="sobre.html" class="btn-ghost">Nossa história</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong data-count="12" data-suffix="+">12+</strong>
+              <span>Produtos</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong data-count="5" data-suffix=" mil+">5 mil+</strong>
+              <span>Clientes</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong data-count="4.8" data-decimals="1">4.8</strong>
+              <span>Avaliação</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-product-card">
+            <img
+              src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=560&h=400&fit=crop&auto=format&q=85"
+              alt="Headphone JBL"
+              class="hero-product-img"
+              loading="eager"
+            />
+            <div class="hero-product-info">
+              <p class="hero-product-name">Headphone Bluetooth JBL</p>
+              <p class="hero-product-price">R$ 199,90</p>
+            </div>
+          </div>
+
+          <div class="hero-accent-card hero-card-1">
+            <div class="accent-card-icon violet">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="accent-card-info">
+              Frete grátis
+              <span>em compras acima de R$ 299</span>
+            </div>
+          </div>
+
+          <div class="hero-accent-card hero-card-2">
+            <div class="accent-card-icon cyan">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="accent-card-info">
+              Garantia 30 dias
+              <span>em todos os produtos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <section class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-inner">
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Frete Grátis acima de R$ 299</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Garantia de 30 Dias</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Pagamento Seguro</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Produtos Originais</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Entrega para Todo o Brasil</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Atendimento Seg–Sáb</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Mais de 5.000 Clientes</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>4.8 Estrelas de Avaliação</span>
+          <!-- duplicate for seamless loop -->
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Frete Grátis acima de R$ 299</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Garantia de 30 Dias</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Pagamento Seguro</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Produtos Originais</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Entrega para Todo o Brasil</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Atendimento Seg–Sáb</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Mais de 5.000 Clientes</span>
+          <span class="marquee-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>4.8 Estrelas de Avaliação</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BENTO GRID ===== -->
+    <section class="secao bento-secao" aria-labelledby="titulo-diferenciais">
+      <div class="container">
+        <div class="secao-header">
+          <div>
+            <span class="secao-eyebrow">Por que escolher a AlphaDrop</span>
+            <h2 class="secao-titulo" id="titulo-diferenciais">
+              Uma experiência de<br>compra <span class="gradient-text">diferente</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+
+          <div class="bento-card bento-lg reveal">
+            <span class="bento-tag violet">Curadoria</span>
+            <div class="bento-card-icon violet">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>Produtos selecionados com critério</h3>
+            <p>Cada produto passa por análise de qualidade, avaliações verificadas e testes de desempenho antes de entrar no catálogo.</p>
+            <div class="bento-stat-row">
+              <div class="bento-stat"><strong>12</strong><span>Produtos</span></div>
+              <div class="bento-stat"><strong>4.8</strong><span>Avaliação média</span></div>
+              <div class="bento-stat"><strong>100%</strong><span>Originais</span></div>
+            </div>
+          </div>
+
+          <div class="bento-card bento-md reveal reveal-delay-1">
+            <span class="bento-tag cyan">Logística</span>
+            <div class="bento-card-icon cyan">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>Entrega rápida em todo o Brasil</h3>
+            <p>Parceria com as principais transportadoras. Rastreio em tempo real direto no seu e-mail após o pedido.</p>
+          </div>
+
+          <div class="bento-card bento-sm reveal reveal-delay-2">
+            <div class="bento-card-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Pagamento 100% seguro</h3>
+            <p>SSL, antifraude e criptografia em todas as transações.</p>
+          </div>
+
+          <div class="bento-card bento-sm reveal reveal-delay-3">
+            <div class="bento-card-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Suporte humano</h3>
+            <p>Equipe disponível de segunda a sábado para resolver qualquer dúvida.</p>
+          </div>
+
+          <div class="bento-card bento-sm reveal reveal-delay-4">
+            <div class="bento-card-icon violet">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Garantia 30 dias</h3>
+            <p>Não ficou satisfeito? Devolução sem perguntas em até 30 dias.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUTOS EM DESTAQUE ===== -->
+    <section class="secao secao-destaque" aria-labelledby="titulo-destaque">
+      <div class="container">
+        <div class="secao-header">
+          <div>
+            <span class="secao-eyebrow">Curadoria semanal</span>
+            <h2 class="secao-titulo" id="titulo-destaque">Produtos em destaque</h2>
+            <p class="secao-subtitulo">Os mais vendidos e melhor avaliados da semana.</p>
+          </div>
+          <a href="produtos.html" class="btn-ver-todos" aria-label="Ver todos os produtos">
+            Ver todos
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <div class="produtos-grid" id="grid-destaque" role="list" aria-label="Produtos em destaque">
+          <div class="skeleton-card"><div class="skeleton-img skeleton-pulse"></div><div class="skeleton-body"><div class="skeleton-badge skeleton-pulse"></div><div class="skeleton-title skeleton-pulse"></div><div class="skeleton-title-2 skeleton-pulse"></div><div class="skeleton-stars skeleton-pulse"></div><div class="skeleton-price skeleton-pulse"></div></div><div class="skeleton-btn skeleton-pulse"></div></div>
+          <div class="skeleton-card"><div class="skeleton-img skeleton-pulse"></div><div class="skeleton-body"><div class="skeleton-badge skeleton-pulse"></div><div class="skeleton-title skeleton-pulse"></div><div class="skeleton-title-2 skeleton-pulse"></div><div class="skeleton-stars skeleton-pulse"></div><div class="skeleton-price skeleton-pulse"></div></div><div class="skeleton-btn skeleton-pulse"></div></div>
+          <div class="skeleton-card"><div class="skeleton-img skeleton-pulse"></div><div class="skeleton-body"><div class="skeleton-badge skeleton-pulse"></div><div class="skeleton-title skeleton-pulse"></div><div class="skeleton-title-2 skeleton-pulse"></div><div class="skeleton-stars skeleton-pulse"></div><div class="skeleton-price skeleton-pulse"></div></div><div class="skeleton-btn skeleton-pulse"></div></div>
+          <div class="skeleton-card"><div class="skeleton-img skeleton-pulse"></div><div class="skeleton-body"><div class="skeleton-badge skeleton-pulse"></div><div class="skeleton-title skeleton-pulse"></div><div class="skeleton-title-2 skeleton-pulse"></div><div class="skeleton-stars skeleton-pulse"></div><div class="skeleton-price skeleton-pulse"></div></div><div class="skeleton-btn skeleton-pulse"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIAS ===== -->
+    <section class="secao categorias-secao" aria-labelledby="titulo-categorias">
+      <div class="container">
+        <div class="secao-header">
+          <div>
+            <span class="secao-eyebrow">Navegue por área</span>
+            <h2 class="secao-titulo" id="titulo-categorias">Categorias</h2>
+          </div>
+          <a href="produtos.html" class="btn-ver-todos" aria-label="Ver todos os produtos">
+            Ver catálogo completo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <div class="categorias-grid">
+          <a href="produtos.html?categoria=Audio" class="categoria-card reveal reveal-delay-1" style="--cat-cor:#a78bfa;--cat-glow:rgba(167,139,250,0.12);">
+            <div class="cat-icone-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </div>
+            <div class="cat-info">
+              <h3>Áudio</h3>
+              <span class="cat-count" id="count-audio">2 produtos</span>
+              <span class="cat-desc">Headphones e fones premium</span>
+            </div>
+          </a>
+
+          <a href="produtos.html?categoria=Periféricos" class="categoria-card reveal reveal-delay-2" style="--cat-cor:#67e8f9;--cat-glow:rgba(103,232,249,0.1);">
+            <div class="cat-icone-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="cat-info">
+              <h3>Periféricos</h3>
+              <span class="cat-count" id="count-perifericos">3 produtos</span>
+              <span class="cat-desc">Teclado, mouse e mousepad</span>
+            </div>
+          </a>
+
+          <a href="produtos.html?categoria=Armazenamento" class="categoria-card reveal reveal-delay-3" style="--cat-cor:#34d399;--cat-glow:rgba(52,211,153,0.1);">
+            <div class="cat-icone-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+            </div>
+            <div class="cat-info">
+              <h3>Armazenamento</h3>
+              <span class="cat-count" id="count-armazenamento">2 produtos</span>
+              <span class="cat-desc">SSDs e pendrives</span>
+            </div>
+          </a>
+
+          <a href="produtos.html?categoria=Acessórios" class="categoria-card reveal reveal-delay-4" style="--cat-cor:#fbbf24;--cat-glow:rgba(251,191,36,0.1);">
+            <div class="cat-icone-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <div class="cat-info">
+              <h3>Acessórios</h3>
+              <span class="cat-count" id="count-acessorios">3 produtos</span>
+              <span class="cat-desc">Hubs, cabos e carregadores</span>
+            </div>
+          </a>
+
+          <a href="produtos.html?categoria=Monitores" class="categoria-card reveal reveal-delay-5" style="--cat-cor:#f472b6;--cat-glow:rgba(244,114,182,0.1);">
+            <div class="cat-icone-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="cat-info">
+              <h3>Monitores</h3>
+              <span class="cat-count" id="count-monitores">2 produtos</span>
+              <span class="cat-desc">Monitores e webcams</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-secao reveal" aria-labelledby="titulo-cta">
+      <div class="container">
+        <div class="cta-inner">
+          <span class="secao-eyebrow" style="display:block;text-align:center;margin-bottom:var(--s-4);">Pronto para começar?</span>
+          <h2 id="titulo-cta">Tecnologia de ponta<br>ao seu alcance</h2>
+          <p>Explore o catálogo completo e encontre o produto perfeito para o seu setup. Frete rápido, pagamento seguro e garantia em todos os itens.</p>
+          <div style="display:flex;gap:var(--s-4);justify-content:center;flex-wrap:wrap;">
+            <a href="produtos.html" class="btn-primary">
+              Ver todos os produtos
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="contato.html" class="btn-ghost">Falar com suporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="footer-logo" aria-label="AlphaDrop — Página inicial">
+            <div class="footer-logo-icon" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span>Alpha<span>Drop</span></span>
+          </a>
+          <p class="footer-desc">Sua loja de eletrônicos e acessórios tech. Qualidade, preço justo e entrega garantida em todo o Brasil.</p>
+          <div class="footer-social" aria-label="Redes sociais">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" class="footer-social-link" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Loja</h4>
+          <ul class="footer-lista" role="list">
+            <li><a href="produtos.html">Todos os Produtos</a></li>
+            <li><a href="produtos.html?categoria=Audio">Áudio</a></li>
+            <li><a href="produtos.html?categoria=Periféricos">Periféricos</a></li>
+            <li><a href="produtos.html?categoria=Armazenamento">Armazenamento</a></li>
+            <li><a href="produtos.html?categoria=Acessórios">Acessórios</a></li>
+            <li><a href="produtos.html?categoria=Monitores">Monitores</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Institucional</h4>
+          <ul class="footer-lista" role="list">
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Trocas e Devoluções</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Fale Conosco</h4>
+          <ul class="footer-lista footer-lista-contato" role="list">
+            <li><a href="mailto:contato@alphadrop.com.br" class="footer-contato-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>contato@alphadrop.com.br</a></li>
+            <li><a href="tel:+558530000000" class="footer-contato-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16h1.92z"/></svg>(85) 3000-0000</a></li>
+            <li><span class="footer-contato-link footer-contato-texto"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Fortaleza, CE</span></li>
+            <li><span class="footer-contato-link footer-contato-texto"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Seg–Sex: 9h–18h · Sáb: 9h–13h</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom-wrapper">
+      <div class="container">
+        <div class="footer-bottom">
+          <span class="footer-copy">© 2026 <strong>AlphaDrop</strong>. Todos os direitos reservados.</span>
+          <div class="footer-selos" aria-label="Selos de confiança">
+            <span class="footer-selo"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Compra Segura</span>
+            <span class="footer-selo"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Garantia 30 dias</span>
+            <span class="footer-selo"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Frete Rápido</span>
+          </div>
+          <span class="footer-admin"><a href="admin/index.php">Área Admin</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="btn-scroll-top" id="btn-scroll-top" aria-label="Voltar ao topo">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
